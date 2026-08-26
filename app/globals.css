@@ -617,7 +617,7 @@ button {
 
 @media (max-width: 640px) {
   body {
-    background: var(--pink-200);
+    background: var(--page-bg-mid);
   }
 
   .page-shell {
