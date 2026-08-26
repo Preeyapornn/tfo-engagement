@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "TFO Engagement Hub",
   description: "Support hub for Instagram and X engagement campaigns",
   icons: {
-    icon: "/tfo-engagement-logo.png",
+    icon: "/favicon.ico",
   },
 };
 

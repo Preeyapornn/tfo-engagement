@@ -617,7 +617,12 @@ button {
 
 @media (max-width: 640px) {
   body {
-    background: var(--page-bg-mid);
+     background: linear-gradient(
+    180deg,
+    var(--page-bg-top) 0%,
+    var(--page-bg-mid) 44%,
+    var(--color-pink-200) 100%
+  );
   }
 
   .page-shell {
