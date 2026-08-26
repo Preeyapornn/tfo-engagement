@@ -13,7 +13,7 @@
   --soft-shadow: rgba(64, 38, 31, 0.18);
   --insta-start: #ff7aa9;
   --insta-mid: #e66ad7;
-  --pink:#febadc;
+  --pink: #febadc;
   --pink2: #ffb8ea;
   --pink3: #ef97b4;
   --pink4: #fda5be;
@@ -616,8 +616,12 @@ button {
 }
 
 @media (max-width: 640px) {
+  body {
+    background: var(--page-bg-mid);
+  }
+
   .page-shell {
-    width: min(100%, 540px);
+    width: 100%;
     padding-top: 10px;
     padding-left: 15px;
     padding-right: 15px;

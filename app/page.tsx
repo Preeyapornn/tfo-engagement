@@ -4,7 +4,7 @@ export default function Home() {
       <div className="mobile-hero" aria-hidden="true">
         <div className="mobile-cloud">
           <img
-            src="/tfo-engagement-logo.png"
+            src="/tfo-banner.png"
             alt="TFO Engagement Hub"
             className="mobile-brand-image"
           />
@@ -91,7 +91,7 @@ export default function Home() {
                   stroke="currentColor"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  stroke-width="2"
+                  strokeWidth="2"
                   d="M4 12h16m-7-7l7 7l-7 7"
                 />
               </svg>
@@ -145,7 +145,7 @@ export default function Home() {
                   stroke="currentColor"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  stroke-width="2"
+                  strokeWidth="2"
                   d="M4 12h16m-7-7l7 7l-7 7"
                 />
               </svg>
